@@ -1,6 +1,6 @@
 {
-  "title": "日本の歴史をたどる旅",
-  "subtitle": "文化 · 読み時間 約4分",
+  "title": "日本の探査機、火星の衛星に接近へ",
+  "subtitle": "科学・宇宙 · 読み時間 約4分",
   "segments": [
     {
       "text": "日本",
@@ -14,10 +14,88 @@
       "meaning": null
     },
     {
-      "text": "歴史",
-      "reading": "れきし",
-      "meaning": "history",
-      "jlpt": "N4"
+      "text": "宇宙",
+      "reading": "うちゅう",
+      "meaning": "space, universe",
+      "jlpt": "N3"
+    },
+    {
+      "text": "探査機",
+      "reading": "たんさき",
+      "meaning": "probe, explorer",
+      "jlpt": "N1"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "火星",
+      "reading": "かせい",
+      "meaning": "Mars",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "衛星",
+      "reading": "えいせい",
+      "meaning": "satellite, moon",
+      "jlpt": "N2"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "近づいて",
+      "reading": "ちかづいて",
+      "meaning": "to approach",
+      "jlpt": "N3",
+      "base": "近づく",
+      "baseReading": "ちかづく"
+    },
+    {
+      "text": "いる",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "発表",
+      "reading": "はっぴょう",
+      "meaning": "announcement",
+      "jlpt": "N3"
+    },
+    {
+      "text": "されました",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "この",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "計画",
+      "reading": "けいかく",
+      "meaning": "plan, project",
+      "jlpt": "N3"
     },
     {
       "text": "は",
@@ -25,18 +103,533 @@
       "meaning": null
     },
     {
-      "text": "とても",
-      "reading": "とても",
-      "meaning": "very",
+      "text": "世界",
+      "reading": "せかい",
+      "meaning": "world",
       "jlpt": "N5"
     },
     {
-      "text": "長く",
-      "reading": "ながく",
-      "meaning": "long",
+      "text": "で",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "初めて",
+      "reading": "はじめて",
+      "meaning": "for the first time",
+      "jlpt": "N4"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "試み",
+      "reading": "こころみ",
+      "meaning": "attempt",
+      "jlpt": "N2"
+    },
+    {
+      "text": "として",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "注目",
+      "reading": "ちゅうもく",
+      "meaning": "attention",
+      "jlpt": "N2"
+    },
+    {
+      "text": "されて",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "います",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "探査機",
+      "reading": "たんさき",
+      "meaning": "probe",
+      "jlpt": "N1"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "火星",
+      "reading": "かせい",
+      "meaning": "Mars",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "周り",
+      "reading": "まわり",
+      "meaning": "surroundings",
+      "jlpt": "N4"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "回る",
+      "reading": "まわる",
+      "meaning": "to go around",
+      "jlpt": "N4"
+    },
+    {
+      "text": "二つ",
+      "reading": "ふたつ",
+      "meaning": "two (things)",
+      "jlpt": "N5"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "衛星",
+      "reading": "えいせい",
+      "meaning": "moon",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "うち",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "大きい",
+      "reading": "おおきい",
+      "meaning": "big",
+      "jlpt": "N5"
+    },
+    {
+      "text": "方",
+      "reading": "ほう",
+      "meaning": "side, one",
+      "jlpt": "N4"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "着陸",
+      "reading": "ちゃくりく",
+      "meaning": "landing",
+      "jlpt": "N2"
+    },
+    {
+      "text": "し",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "表面",
+      "reading": "ひょうめん",
+      "meaning": "surface",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "砂",
+      "reading": "すな",
+      "meaning": "sand",
+      "jlpt": "N3"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "採取",
+      "reading": "さいしゅ",
+      "meaning": "collection, sampling",
+      "jlpt": "N1"
+    },
+    {
+      "text": "する",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "予定",
+      "reading": "よてい",
+      "meaning": "plan, schedule",
+      "jlpt": "N3"
+    },
+    {
+      "text": "です",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "集めた",
+      "reading": "あつめた",
+      "meaning": "to gather",
+      "jlpt": "N4",
+      "base": "集める",
+      "baseReading": "あつめる"
+    },
+    {
+      "text": "砂",
+      "reading": "すな",
+      "meaning": "sand",
+      "jlpt": "N3"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "地球",
+      "reading": "ちきゅう",
+      "meaning": "Earth",
+      "jlpt": "N3"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "持ち帰られ",
+      "reading": "もちかえられ",
+      "meaning": "to be brought back",
+      "jlpt": "N2",
+      "base": "持ち帰る",
+      "baseReading": "もちかえる"
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "研究者",
+      "reading": "けんきゅうしゃ",
+      "meaning": "researcher",
+      "jlpt": "N2"
+    },
+    {
+      "text": "たち",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "詳しく",
+      "reading": "くわしく",
+      "meaning": "in detail",
+      "jlpt": "N3",
+      "base": "詳しい",
+      "baseReading": "くわしい"
+    },
+    {
+      "text": "分析",
+      "reading": "ぶんせき",
+      "meaning": "analysis",
+      "jlpt": "N2"
+    },
+    {
+      "text": "します",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "これ",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "により",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "衛星",
+      "reading": "えいせい",
+      "meaning": "moon",
+      "jlpt": "N2"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "どの",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "ように",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "生まれた",
+      "reading": "うまれた",
+      "meaning": "to be born",
+      "jlpt": "N4",
+      "base": "生まれる",
+      "baseReading": "うまれる"
+    },
+    {
+      "text": "か",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "分かる",
+      "reading": "わかる",
+      "meaning": "to understand",
+      "jlpt": "N5"
+    },
+    {
+      "text": "かもしれません",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "専門家",
+      "reading": "せんもんか",
+      "meaning": "expert",
+      "jlpt": "N2"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "「",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "この",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "成果",
+      "reading": "せいか",
+      "meaning": "result, achievement",
+      "jlpt": "N1"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "太陽系",
+      "reading": "たいようけい",
+      "meaning": "solar system",
+      "jlpt": "N1"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "歴史",
+      "reading": "れきし",
+      "meaning": "history",
+      "jlpt": "N4"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "知る",
+      "reading": "しる",
+      "meaning": "to know",
+      "jlpt": "N5"
+    },
+    {
+      "text": "手がかり",
+      "reading": "てがかり",
+      "meaning": "clue",
+      "jlpt": "N1"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "なる",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "」",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "話して",
+      "reading": "はなして",
+      "meaning": "to talk",
       "jlpt": "N5",
-      "base": "長い",
-      "baseReading": "ながい"
+      "base": "話す",
+      "baseReading": "はなす"
+    },
+    {
+      "text": "います",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "探査機",
+      "reading": "たんさき",
+      "meaning": "probe",
+      "jlpt": "N1"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "帰還",
+      "reading": "きかん",
+      "meaning": "return",
+      "jlpt": "N1"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "数",
+      "reading": "すう",
+      "meaning": "number, several",
+      "jlpt": "N3"
+    },
+    {
+      "text": "年後",
+      "reading": "ねんご",
+      "meaning": "years later",
+      "jlpt": "N4"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "予定",
+      "reading": "よてい",
+      "meaning": "plan, schedule",
+      "jlpt": "N3"
+    },
+    {
+      "text": "で",
+      "reading": null,
+      "meaning": null
     },
     {
       "text": "、",
@@ -55,129 +648,10 @@
       "meaning": null
     },
     {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "分かれて",
-      "reading": "わかれて",
-      "meaning": "to be divided",
-      "jlpt": "N4",
-      "base": "分かれる",
-      "baseReading": "わかれる"
-    },
-    {
-      "text": "います",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "古代",
-      "reading": "こだい",
-      "meaning": "ancient times",
-      "jlpt": "N2"
-    },
-    {
-      "text": "から",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "現代",
-      "reading": "げんだい",
-      "meaning": "modern times",
-      "jlpt": "N3"
-    },
-    {
-      "text": "まで",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "さまざまな",
-      "reading": "さまざまな",
-      "meaning": "various",
-      "jlpt": "N2"
-    },
-    {
-      "text": "出来事",
-      "reading": "できごと",
-      "meaning": "event",
-      "jlpt": "N2"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "起こりました",
-      "reading": "おこりました",
-      "meaning": "happened",
-      "jlpt": "N3",
-      "base": "起こる",
-      "baseReading": "おこる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "まず",
-      "reading": "まず",
-      "meaning": "first",
-      "jlpt": "N3"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "縄文",
-      "reading": "じょうもん",
-      "meaning": "Jomon",
-      "jlpt": "N1"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "には",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "人々",
-      "reading": "ひとびと",
+      "text": "人",
+      "reading": "ひと",
       "meaning": "people",
-      "jlpt": "N3"
+      "jlpt": "N5"
     },
     {
       "text": "が",
@@ -185,26 +659,10 @@
       "meaning": null
     },
     {
-      "text": "狩り",
-      "reading": "かり",
-      "meaning": "hunting",
-      "jlpt": "N2"
-    },
-    {
-      "text": "や",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "漁",
-      "reading": "りょう",
-      "meaning": "fishing",
-      "jlpt": "N1"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
+      "text": "期待",
+      "reading": "きたい",
+      "meaning": "expectation",
+      "jlpt": "N3"
     },
     {
       "text": "して",
@@ -212,478 +670,7 @@
       "meaning": null
     },
     {
-      "text": "暮らして",
-      "reading": "くらして",
-      "meaning": "to live",
-      "jlpt": "N3",
-      "base": "暮らす",
-      "baseReading": "くらす"
-    },
-    {
-      "text": "いました",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "その後",
-      "reading": "そのご",
-      "meaning": "after that",
-      "jlpt": "N3"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "稲作",
-      "reading": "いなさく",
-      "meaning": "rice cultivation",
-      "jlpt": "N1"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "伝わり",
-      "reading": "つたわり",
-      "meaning": "to be transmitted",
-      "jlpt": "N3",
-      "base": "伝わる",
-      "baseReading": "つたわる"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "社会",
-      "reading": "しゃかい",
-      "meaning": "society",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "大きく",
-      "reading": "おおきく",
-      "meaning": "greatly",
-      "jlpt": "N5",
-      "base": "大きい",
-      "baseReading": "おおきい"
-    },
-    {
-      "text": "変わりました",
-      "reading": "かわりました",
-      "meaning": "changed",
-      "jlpt": "N4",
-      "base": "変わる",
-      "baseReading": "かわる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "やがて",
-      "reading": "やがて",
-      "meaning": "eventually",
-      "jlpt": "N2"
-    },
-    {
-      "text": "武士",
-      "reading": "ぶし",
-      "meaning": "samurai",
-      "jlpt": "N1"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "力",
-      "reading": "ちから",
-      "meaning": "power",
-      "jlpt": "N4"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "持ち",
-      "reading": "もち",
-      "meaning": "to hold",
-      "jlpt": "N5",
-      "base": "持つ",
-      "baseReading": "もつ"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "将軍",
-      "reading": "しょうぐん",
-      "meaning": "shogun",
-      "jlpt": "N1"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "国",
-      "reading": "くに",
-      "meaning": "country",
-      "jlpt": "N5"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "治める",
-      "reading": "おさめる",
-      "meaning": "to govern",
-      "jlpt": "N1"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "続きました",
-      "reading": "つづきました",
-      "meaning": "continued",
-      "jlpt": "N4",
-      "base": "続く",
-      "baseReading": "つづく"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "特に",
-      "reading": "とくに",
-      "meaning": "especially",
-      "jlpt": "N3"
-    },
-    {
-      "text": "江戸",
-      "reading": "えど",
-      "meaning": "Edo",
-      "jlpt": "N1"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "平和",
-      "reading": "へいわ",
-      "meaning": "peace",
-      "jlpt": "N3"
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "文化",
-      "reading": "ぶんか",
-      "meaning": "culture",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "発展",
-      "reading": "はってん",
-      "meaning": "development",
-      "jlpt": "N2"
-    },
-    {
-      "text": "しました",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "明治",
-      "reading": "めいじ",
-      "meaning": "Meiji",
-      "jlpt": "N1"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "なると",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "日本",
-      "reading": "にほん",
-      "meaning": "Japan",
-      "jlpt": "N5"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "西洋",
-      "reading": "せいよう",
-      "meaning": "the West",
-      "jlpt": "N2"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "技術",
-      "reading": "ぎじゅつ",
-      "meaning": "technology",
-      "jlpt": "N3"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "取り入れ",
-      "reading": "とりいれ",
-      "meaning": "to adopt",
-      "jlpt": "N2",
-      "base": "取り入れる",
-      "baseReading": "とりいれる"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "急速に",
-      "reading": "きゅうそくに",
-      "meaning": "rapidly",
-      "jlpt": "N2",
-      "base": "急速",
-      "baseReading": "きゅうそく"
-    },
-    {
-      "text": "近代",
-      "reading": "きんだい",
-      "meaning": "modern age",
-      "jlpt": "N2"
-    },
-    {
-      "text": "化",
-      "reading": "か",
-      "meaning": "-ization",
-      "jlpt": "N2"
-    },
-    {
-      "text": "しました",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "このように",
-      "reading": "このように",
-      "meaning": "in this way",
-      "jlpt": "N3"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "日本",
-      "reading": "にほん",
-      "meaning": "Japan",
-      "jlpt": "N5"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "歴史",
-      "reading": "れきし",
-      "meaning": "history",
-      "jlpt": "N4"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "学ぶ",
-      "reading": "まなぶ",
-      "meaning": "to learn",
-      "jlpt": "N3"
-    },
-    {
-      "text": "ことで",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "今",
-      "reading": "いま",
-      "meaning": "now",
-      "jlpt": "N5"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "社会",
-      "reading": "しゃかい",
-      "meaning": "society",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "どう",
-      "reading": "どう",
-      "meaning": "how",
-      "jlpt": "N5"
-    },
-    {
-      "text": "作られた",
-      "reading": "つくられた",
-      "meaning": "was made",
-      "jlpt": "N5",
-      "base": "作る",
-      "baseReading": "つくる"
-    },
-    {
-      "text": "か",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "深く",
-      "reading": "ふかく",
-      "meaning": "deeply",
-      "jlpt": "N3",
-      "base": "深い",
-      "baseReading": "ふかい"
-    },
-    {
-      "text": "理解",
-      "reading": "りかい",
-      "meaning": "understanding",
-      "jlpt": "N3"
-    },
-    {
-      "text": "できます",
+      "text": "います",
       "reading": null,
       "meaning": null
     },
