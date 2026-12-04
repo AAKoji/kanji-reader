@@ -1,22 +1,11 @@
 {
-  "title": "都市の緑化が進む、自然と共生する街づくり",
-  "subtitle": "環境 · 読み時間 約3分",
+  "title": "日本の観光地、冬の人気が高まる",
+  "subtitle": "観光 · 読み時間 約3分",
   "segments": [
     {
-      "text": "近年",
-      "reading": "きんねん",
-      "meaning": "recent years",
-      "jlpt": "N2"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "世界",
-      "reading": "せかい",
-      "meaning": "world",
+      "text": "冬",
+      "reading": "ふゆ",
+      "meaning": "winter",
       "jlpt": "N5"
     },
     {
@@ -25,10 +14,34 @@
       "meaning": null
     },
     {
-      "text": "多く",
-      "reading": "おおく",
-      "meaning": "many",
-      "jlpt": "N4"
+      "text": "季節",
+      "reading": "きせつ",
+      "meaning": "season",
+      "jlpt": "N3"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "迎え",
+      "reading": "むかえ",
+      "meaning": "to welcome, greet",
+      "jlpt": "N3",
+      "base": "迎える",
+      "baseReading": "むかえる"
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
+      "jlpt": "N5"
     },
     {
       "text": "の",
@@ -36,21 +49,10 @@
       "meaning": null
     },
     {
-      "text": "都市",
-      "reading": "とし",
-      "meaning": "city",
+      "text": "観光地",
+      "reading": "かんこうち",
+      "meaning": "tourist destination",
       "jlpt": "N3"
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "緑化",
-      "reading": "りょっか",
-      "meaning": "greening",
-      "jlpt": "N1"
     },
     {
       "text": "が",
@@ -58,18 +60,18 @@
       "meaning": null
     },
     {
-      "text": "急速に",
-      "reading": "きゅうそくに",
-      "meaning": "rapidly",
+      "text": "再び",
+      "reading": "ふたたび",
+      "meaning": "again",
       "jlpt": "N2"
     },
     {
-      "text": "進んで",
-      "reading": "すすんで",
-      "meaning": "to advance",
-      "jlpt": "N3",
-      "base": "進む",
-      "baseReading": "すすむ"
+      "text": "にぎわって",
+      "reading": "にぎわって",
+      "meaning": "to be lively, bustling",
+      "jlpt": "N2",
+      "base": "にぎわう",
+      "baseReading": "にぎわう"
     },
     {
       "text": "います",
@@ -82,10 +84,21 @@
       "meaning": null
     },
     {
-      "text": "ビル",
-      "reading": "びる",
-      "meaning": "building",
-      "jlpt": "N5"
+      "text": "特に",
+      "reading": "とくに",
+      "meaning": "especially",
+      "jlpt": "N3"
+    },
+    {
+      "text": "海外",
+      "reading": "かいがい",
+      "meaning": "overseas",
+      "jlpt": "N3"
+    },
+    {
+      "text": "から",
+      "reading": null,
+      "meaning": null
     },
     {
       "text": "の",
@@ -93,13 +106,312 @@
       "meaning": null
     },
     {
-      "text": "屋上",
-      "reading": "おくじょう",
-      "meaning": "rooftop",
+      "text": "旅行者",
+      "reading": "りょこうしゃ",
+      "meaning": "traveler",
+      "jlpt": "N3"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "増加",
+      "reading": "ぞうか",
+      "meaning": "increase",
       "jlpt": "N2"
     },
     {
+      "text": "して",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "おり",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "各地",
+      "reading": "かくち",
+      "meaning": "various places",
+      "jlpt": "N2"
+    },
+    {
+      "text": "で",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "活気",
+      "reading": "かっき",
+      "meaning": "vigor, liveliness",
+      "jlpt": "N1"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "戻って",
+      "reading": "もどって",
+      "meaning": "to return",
+      "jlpt": "N4",
+      "base": "戻る",
+      "baseReading": "もどる"
+    },
+    {
+      "text": "きました",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "北海道",
+      "reading": "ほっかいどう",
+      "meaning": "Hokkaido",
+      "jlpt": "N5"
+    },
+    {
+      "text": "では",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "雪",
+      "reading": "ゆき",
+      "meaning": "snow",
+      "jlpt": "N5"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "目当て",
+      "reading": "めあて",
+      "meaning": "aim, goal",
+      "jlpt": "N1"
+    },
+    {
       "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "訪れる",
+      "reading": "おとずれる",
+      "meaning": "to visit",
+      "jlpt": "N2"
+    },
+    {
+      "text": "観光客",
+      "reading": "かんこうきゃく",
+      "meaning": "tourist",
+      "jlpt": "N3"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "多く",
+      "reading": "おおく",
+      "meaning": "many",
+      "jlpt": "N4",
+      "base": "多い",
+      "baseReading": "おおい"
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "スキー",
+      "reading": "スキー",
+      "meaning": "ski",
+      "jlpt": "N4"
+    },
+    {
+      "text": "場",
+      "reading": "じょう",
+      "meaning": "place, venue",
+      "jlpt": "N3"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "連日",
+      "reading": "れんじつ",
+      "meaning": "consecutive days",
+      "jlpt": "N1"
+    },
+    {
+      "text": "満員",
+      "reading": "まんいん",
+      "meaning": "full, no vacancy",
+      "jlpt": "N2"
+    },
+    {
+      "text": "だ",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "そうです",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "質",
+      "reading": "しつ",
+      "meaning": "quality",
+      "jlpt": "N3"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "高い",
+      "reading": "たかい",
+      "meaning": "high",
+      "jlpt": "N5"
+    },
+    {
+      "text": "雪",
+      "reading": "ゆき",
+      "meaning": "snow",
+      "jlpt": "N5"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "世界",
+      "reading": "せかい",
+      "meaning": "world",
+      "jlpt": "N5"
+    },
+    {
+      "text": "的",
+      "reading": "てき",
+      "meaning": "-ical, -like",
+      "jlpt": "N3"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "有名",
+      "reading": "ゆうめい",
+      "meaning": "famous",
+      "jlpt": "N5"
+    },
+    {
+      "text": "です",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "京都",
+      "reading": "きょうと",
+      "meaning": "Kyoto",
+      "jlpt": "N5"
+    },
+    {
+      "text": "や",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "奈良",
+      "reading": "なら",
+      "meaning": "Nara",
+      "jlpt": "N5"
+    },
+    {
+      "text": "などの",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "古都",
+      "reading": "こと",
+      "meaning": "ancient capital",
+      "jlpt": "N1"
+    },
+    {
+      "text": "では",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "伝統的",
+      "reading": "でんとうてき",
+      "meaning": "traditional",
+      "jlpt": "N2"
+    },
+    {
+      "text": "な",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "寺",
+      "reading": "てら",
+      "meaning": "temple",
+      "jlpt": "N4"
+    },
+    {
+      "text": "や",
       "reading": null,
       "meaning": null
     },
@@ -110,56 +422,15 @@
       "jlpt": "N1"
     },
     {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "作り",
-      "reading": "つくり",
-      "meaning": "to make",
-      "jlpt": "N5",
-      "base": "作る",
-      "baseReading": "つくる"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "街路樹",
-      "reading": "がいろじゅ",
-      "meaning": "roadside trees",
-      "jlpt": "N1"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "増やす",
-      "reading": "ふやす",
-      "meaning": "to increase",
-      "jlpt": "N3"
-    },
-    {
-      "text": "取り組み",
-      "reading": "とりくみ",
-      "meaning": "effort",
-      "jlpt": "N2"
-    },
-    {
       "text": "が",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "注目",
-      "reading": "ちゅうもく",
-      "meaning": "attention",
-      "jlpt": "N2"
+      "text": "人気",
+      "reading": "にんき",
+      "meaning": "popularity",
+      "jlpt": "N4"
     },
     {
       "text": "を",
@@ -169,7 +440,7 @@
     {
       "text": "集めて",
       "reading": "あつめて",
-      "meaning": "to gather",
+      "meaning": "to gather, collect",
       "jlpt": "N4",
       "base": "集める",
       "baseReading": "あつめる"
@@ -190,142 +461,10 @@
       "meaning": null
     },
     {
-      "text": "都市",
-      "reading": "とし",
-      "meaning": "city",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "気温",
-      "reading": "きおん",
-      "meaning": "temperature",
-      "jlpt": "N3"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "周辺",
-      "reading": "しゅうへん",
-      "meaning": "surroundings",
+      "text": "一方",
+      "reading": "いっぽう",
+      "meaning": "on the other hand",
       "jlpt": "N2"
-    },
-    {
-      "text": "より",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "高く",
-      "reading": "たかく",
-      "meaning": "high",
-      "jlpt": "N5",
-      "base": "高い",
-      "baseReading": "たかい"
-    },
-    {
-      "text": "なり",
-      "reading": "なり",
-      "meaning": "to become",
-      "jlpt": "N5",
-      "base": "なる",
-      "baseReading": "なる"
-    },
-    {
-      "text": "やすく",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "この",
-      "reading": "この",
-      "meaning": "this",
-      "jlpt": "N5"
-    },
-    {
-      "text": "現象",
-      "reading": "げんしょう",
-      "meaning": "phenomenon",
-      "jlpt": "N2"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "「",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "ヒートアイランド",
-      "reading": "ひーとあいらんど",
-      "meaning": "heat island",
-      "jlpt": "N1"
-    },
-    {
-      "text": "」",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "と",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "呼ばれて",
-      "reading": "よばれて",
-      "meaning": "to be called",
-      "jlpt": "N4",
-      "base": "呼ぶ",
-      "baseReading": "よぶ"
-    },
-    {
-      "text": "います",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "植物",
-      "reading": "しょくぶつ",
-      "meaning": "plants",
-      "jlpt": "N3"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "増やす",
-      "reading": "ふやす",
-      "meaning": "to increase",
-      "jlpt": "N3"
-    },
-    {
-      "text": "こと",
-      "reading": "こと",
-      "meaning": "thing",
-      "jlpt": "N5"
     },
     {
       "text": "で",
@@ -333,10 +472,99 @@
       "meaning": null
     },
     {
-      "text": "気温",
-      "reading": "きおん",
-      "meaning": "temperature",
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "観光客",
+      "reading": "かんこうきゃく",
+      "meaning": "tourist",
       "jlpt": "N3"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "集中",
+      "reading": "しゅうちゅう",
+      "meaning": "concentration",
+      "jlpt": "N2"
+    },
+    {
+      "text": "による",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "混雑",
+      "reading": "こんざつ",
+      "meaning": "congestion, crowding",
+      "jlpt": "N2"
+    },
+    {
+      "text": "も",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "課題",
+      "reading": "かだい",
+      "meaning": "issue, challenge",
+      "jlpt": "N2"
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "なって",
+      "reading": "なって",
+      "meaning": "to become",
+      "jlpt": "N5",
+      "base": "なる",
+      "baseReading": "なる"
+    },
+    {
+      "text": "います",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "政府",
+      "reading": "せいふ",
+      "meaning": "government",
+      "jlpt": "N2"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "地方",
+      "reading": "ちほう",
+      "meaning": "region, countryside",
+      "jlpt": "N3"
+    },
+    {
+      "text": "への",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "分散",
+      "reading": "ぶんさん",
+      "meaning": "dispersion",
+      "jlpt": "N1"
     },
     {
       "text": "を",
@@ -344,32 +572,29 @@
       "meaning": null
     },
     {
-      "text": "下げる",
-      "reading": "さげる",
-      "meaning": "to lower",
-      "jlpt": "N3"
+      "text": "促す",
+      "reading": "うながす",
+      "meaning": "to urge, promote",
+      "jlpt": "N1"
     },
     {
-      "text": "効果",
-      "reading": "こうか",
-      "meaning": "effect",
-      "jlpt": "N3"
+      "text": "対策",
+      "reading": "たいさく",
+      "meaning": "measure, countermeasure",
+      "jlpt": "N2"
     },
     {
-      "text": "が",
+      "text": "を",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "期待",
-      "reading": "きたい",
-      "meaning": "expectation",
-      "jlpt": "N3"
-    },
-    {
-      "text": "されて",
-      "reading": null,
-      "meaning": null
+      "text": "進めて",
+      "reading": "すすめて",
+      "meaning": "to advance, promote",
+      "jlpt": "N3",
+      "base": "進める",
+      "baseReading": "すすめる"
     },
     {
       "text": "います",
@@ -387,139 +612,16 @@
       "meaning": null
     },
     {
-      "text": "また",
-      "reading": "また",
-      "meaning": "also",
-      "jlpt": "N5"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "緑",
-      "reading": "みどり",
-      "meaning": "green",
-      "jlpt": "N4"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "増える",
-      "reading": "ふえる",
-      "meaning": "to increase",
+      "text": "専門",
+      "reading": "せんもん",
+      "meaning": "specialty, expert field",
       "jlpt": "N3"
     },
     {
-      "text": "と",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "鳥",
-      "reading": "とり",
-      "meaning": "birds",
-      "jlpt": "N5"
-    },
-    {
-      "text": "や",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "昆虫",
-      "reading": "こんちゅう",
-      "meaning": "insects",
-      "jlpt": "N1"
-    },
-    {
-      "text": "など",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "生き物",
-      "reading": "いきもの",
-      "meaning": "living creatures",
+      "text": "家",
+      "reading": "か",
+      "meaning": "specialist",
       "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "戻って",
-      "reading": "もどって",
-      "meaning": "to return",
-      "jlpt": "N4",
-      "base": "戻る",
-      "baseReading": "もどる"
-    },
-    {
-      "text": "き",
-      "reading": "き",
-      "meaning": "to come",
-      "jlpt": "N5",
-      "base": "くる",
-      "baseReading": "くる"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "豊かな",
-      "reading": "ゆたかな",
-      "meaning": "rich",
-      "jlpt": "N3",
-      "base": "豊か",
-      "baseReading": "ゆたか"
-    },
-    {
-      "text": "生態系",
-      "reading": "せいたいけい",
-      "meaning": "ecosystem",
-      "jlpt": "N1"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "育ちます",
-      "reading": "そだちます",
-      "meaning": "to grow",
-      "jlpt": "N3",
-      "base": "育つ",
-      "baseReading": "そだつ"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "専門家",
-      "reading": "せんもんか",
-      "meaning": "expert",
-      "jlpt": "N2"
     },
     {
       "text": "は",
@@ -532,33 +634,46 @@
       "meaning": null
     },
     {
-      "text": "自然",
-      "reading": "しぜん",
-      "meaning": "nature",
-      "jlpt": "N3"
+      "text": "地域",
+      "reading": "ちいき",
+      "meaning": "area, region",
+      "jlpt": "N2"
     },
     {
-      "text": "と",
+      "text": "の",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "共生",
-      "reading": "きょうせい",
-      "meaning": "coexistence",
-      "jlpt": "N1"
-    },
-    {
-      "text": "する",
-      "reading": "する",
-      "meaning": "to do",
-      "jlpt": "N5"
-    },
-    {
-      "text": "街づくり",
-      "reading": "まちづくり",
-      "meaning": "town planning",
+      "text": "魅力",
+      "reading": "みりょく",
+      "meaning": "charm, appeal",
       "jlpt": "N2"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "広く",
+      "reading": "ひろく",
+      "meaning": "widely",
+      "jlpt": "N5",
+      "base": "広い",
+      "baseReading": "ひろい"
+    },
+    {
+      "text": "伝える",
+      "reading": "つたえる",
+      "meaning": "to convey",
+      "jlpt": "N3"
+    },
+    {
+      "text": "こと",
+      "reading": "こと",
+      "meaning": "thing, matter",
+      "jlpt": "N4"
     },
     {
       "text": "が",
@@ -566,33 +681,15 @@
       "meaning": null
     },
     {
-      "text": "これから",
-      "reading": "これから",
-      "meaning": "from now on",
-      "jlpt": "N4"
-    },
-    {
-      "text": "ますます",
-      "reading": "ますます",
-      "meaning": "increasingly",
-      "jlpt": "N2"
-    },
-    {
-      "text": "重要",
-      "reading": "じゅうよう",
+      "text": "大切",
+      "reading": "たいせつ",
       "meaning": "important",
-      "jlpt": "N3"
+      "jlpt": "N5"
     },
     {
-      "text": "に",
+      "text": "だ",
       "reading": null,
       "meaning": null
-    },
-    {
-      "text": "なる",
-      "reading": "なる",
-      "meaning": "to become",
-      "jlpt": "N5"
     },
     {
       "text": "」",
@@ -605,80 +702,17 @@
       "meaning": null
     },
     {
-      "text": "話して",
-      "reading": "はなして",
-      "meaning": "to speak",
-      "jlpt": "N5",
-      "base": "話す",
-      "baseReading": "はなす"
+      "text": "述べて",
+      "reading": "のべて",
+      "meaning": "to state",
+      "jlpt": "N2",
+      "base": "述べる",
+      "baseReading": "のべる"
     },
     {
       "text": "います",
       "reading": null,
       "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "私たち",
-      "reading": "わたしたち",
-      "meaning": "we",
-      "jlpt": "N5"
-    },
-    {
-      "text": "一人一人",
-      "reading": "ひとりひとり",
-      "meaning": "each person",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "意識",
-      "reading": "いしき",
-      "meaning": "awareness",
-      "jlpt": "N2"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "未来",
-      "reading": "みらい",
-      "meaning": "future",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "環境",
-      "reading": "かんきょう",
-      "meaning": "environment",
-      "jlpt": "N3"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "守ります",
-      "reading": "まもります",
-      "meaning": "to protect",
-      "jlpt": "N3",
-      "base": "守る",
-      "baseReading": "まもる"
     },
     {
       "text": "。",
