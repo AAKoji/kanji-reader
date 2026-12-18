@@ -1,11 +1,11 @@
 {
-  "title": "日本の歴史を学ぶ意義",
-  "subtitle": "文化 · 読み時間 約4分",
+  "title": "音楽とアートの融合展、東京で開幕",
+  "subtitle": "文化 · 読み時間 約3分",
   "segments": [
     {
-      "text": "日本",
-      "reading": "にほん",
-      "meaning": "Japan",
+      "text": "東京",
+      "reading": "とうきょう",
+      "meaning": "Tokyo",
       "jlpt": "N5"
     },
     {
@@ -14,10 +14,326 @@
       "meaning": null
     },
     {
-      "text": "歴史",
-      "reading": "れきし",
-      "meaning": "history",
+      "text": "美術館",
+      "reading": "びじゅつかん",
+      "meaning": "art museum",
       "jlpt": "N4"
+    },
+    {
+      "text": "で",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "音楽",
+      "reading": "おんがく",
+      "meaning": "music",
+      "jlpt": "N5"
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "アート",
+      "reading": "アート",
+      "meaning": "art",
+      "jlpt": "N4"
+    },
+    {
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "組み合わせた",
+      "reading": "くみあわせた",
+      "meaning": "combined",
+      "jlpt": "N2",
+      "base": "組み合わせる",
+      "baseReading": "くみあわせる"
+    },
+    {
+      "text": "展覧会",
+      "reading": "てんらんかい",
+      "meaning": "exhibition",
+      "jlpt": "N2"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "始まりました",
+      "reading": "はじまりました",
+      "meaning": "began",
+      "jlpt": "N5",
+      "base": "始まる",
+      "baseReading": "はじまる"
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "この",
+      "reading": "この",
+      "meaning": "this",
+      "jlpt": "N5"
+    },
+    {
+      "text": "展覧会",
+      "reading": "てんらんかい",
+      "meaning": "exhibition",
+      "jlpt": "N2"
+    },
+    {
+      "text": "では",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "来場者",
+      "reading": "らいじょうしゃ",
+      "meaning": "visitor",
+      "jlpt": "N1"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "絵画",
+      "reading": "かいが",
+      "meaning": "painting",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "前",
+      "reading": "まえ",
+      "meaning": "front",
+      "jlpt": "N5"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "立つ",
+      "reading": "たつ",
+      "meaning": "to stand",
+      "jlpt": "N5"
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "その",
+      "reading": "その",
+      "meaning": "that",
+      "jlpt": "N5"
+    },
+    {
+      "text": "色",
+      "reading": "いろ",
+      "meaning": "color",
+      "jlpt": "N5"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "合わせた",
+      "reading": "あわせた",
+      "meaning": "matched",
+      "jlpt": "N3",
+      "base": "合わせる",
+      "baseReading": "あわせる"
+    },
+    {
+      "text": "音",
+      "reading": "おと",
+      "meaning": "sound",
+      "jlpt": "N5"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "流れます",
+      "reading": "ながれます",
+      "meaning": "flows",
+      "jlpt": "N3",
+      "base": "流れる",
+      "baseReading": "ながれる"
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "赤い",
+      "reading": "あかい",
+      "meaning": "red",
+      "jlpt": "N5"
+    },
+    {
+      "text": "作品",
+      "reading": "さくひん",
+      "meaning": "work of art",
+      "jlpt": "N3"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "前",
+      "reading": "まえ",
+      "meaning": "front",
+      "jlpt": "N5"
+    },
+    {
+      "text": "では",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "激しい",
+      "reading": "はげしい",
+      "meaning": "intense",
+      "jlpt": "N2"
+    },
+    {
+      "text": "リズム",
+      "reading": "リズム",
+      "meaning": "rhythm",
+      "jlpt": "N3"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "青い",
+      "reading": "あおい",
+      "meaning": "blue",
+      "jlpt": "N5"
+    },
+    {
+      "text": "作品",
+      "reading": "さくひん",
+      "meaning": "work of art",
+      "jlpt": "N3"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "前",
+      "reading": "まえ",
+      "meaning": "front",
+      "jlpt": "N5"
+    },
+    {
+      "text": "では",
+      "reading": null,
+      "meanull": null,
+      "meaning": null
+    },
+    {
+      "text": "静かな",
+      "reading": "しずかな",
+      "meaning": "quiet",
+      "jlpt": "N5",
+      "base": "静か",
+      "baseReading": "しずか"
+    },
+    {
+      "text": "旋律",
+      "reading": "せんりつ",
+      "meaning": "melody",
+      "jlpt": "N1"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "聞こえます",
+      "reading": "きこえます",
+      "meaning": "can be heard",
+      "jlpt": "N4",
+      "base": "聞こえる",
+      "baseReading": "きこえる"
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "主催者",
+      "reading": "しゅさいしゃ",
+      "meaning": "organizer",
+      "jlpt": "N1"
     },
     {
       "text": "は",
@@ -25,18 +341,138 @@
       "meaning": null
     },
     {
-      "text": "とても",
-      "reading": "とても",
-      "meaning": "very",
+      "text": "「",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "目",
+      "reading": "め",
+      "meaning": "eyes",
       "jlpt": "N5"
     },
     {
-      "text": "長く",
-      "reading": "ながく",
-      "meaning": "long",
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "耳",
+      "reading": "みみ",
+      "meaning": "ears",
+      "jlpt": "N5"
+    },
+    {
+      "text": "で",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "同時に",
+      "reading": "どうじに",
+      "meaning": "simultaneously",
+      "jlpt": "N3",
+      "base": "同時",
+      "baseReading": "どうじ"
+    },
+    {
+      "text": "楽しんで",
+      "reading": "たのしんで",
+      "meaning": "enjoy",
       "jlpt": "N5",
-      "base": "長い",
-      "baseReading": "ながい"
+      "base": "楽しむ",
+      "baseReading": "たのしむ"
+    },
+    {
+      "text": "ほしい",
+      "reading": "ほしい",
+      "meaning": "want (someone to)",
+      "jlpt": "N4"
+    },
+    {
+      "text": "」",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "話して",
+      "reading": "はなして",
+      "meaning": "talk",
+      "jlpt": "N5",
+      "base": "話す",
+      "baseReading": "はなす"
+    },
+    {
+      "text": "います",
+      "reading": "います",
+      "meaning": "to be",
+      "jlpt": "N5",
+      "base": "いる",
+      "baseReading": "いる"
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "展覧会",
+      "reading": "てんらんかい",
+      "meaning": "exhibition",
+      "jlpt": "N2"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "来年",
+      "reading": "らいねん",
+      "meaning": "next year",
+      "jlpt": "N5"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "三月",
+      "reading": "さんがつ",
+      "meaning": "March",
+      "jlpt": "N5"
+    },
+    {
+      "text": "まで",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "開かれて",
+      "reading": "ひらかれて",
+      "meaning": "held/open",
+      "jlpt": "N3",
+      "base": "開く",
+      "baseReading": "ひらく"
+    },
+    {
+      "text": "おり",
+      "reading": "おり",
+      "meaning": "and (formal)",
+      "jlpt": "N3",
+      "base": "おる",
+      "baseReading": "おる"
     },
     {
       "text": "、",
@@ -55,168 +491,9 @@
       "meaning": null
     },
     {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "分かれて",
-      "reading": "わかれて",
-      "meaning": "divided",
-      "jlpt": "N3",
-      "base": "分かれる",
-      "baseReading": "わかれる"
-    },
-    {
-      "text": "います",
-      "reading": "います",
-      "meaning": "to be",
-      "jlpt": "N5",
-      "base": "いる",
-      "baseReading": "いる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "古代",
-      "reading": "こだい",
-      "meaning": "ancient times",
-      "jlpt": "N2"
-    },
-    {
-      "text": "から",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "現代",
-      "reading": "げんだい",
-      "meaning": "modern age",
-      "jlpt": "N2"
-    },
-    {
-      "text": "まで",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "人々",
-      "reading": "ひとびと",
-      "meaning": "people",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "暮らし",
-      "reading": "くらし",
-      "meaning": "livelihood",
-      "jlpt": "N3"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "大きく",
-      "reading": "おおきく",
-      "meaning": "greatly",
-      "jlpt": "N5",
-      "base": "大きい",
-      "baseReading": "おおきい"
-    },
-    {
-      "text": "変わって",
-      "reading": "かわって",
-      "meaning": "changed",
-      "jlpt": "N4",
-      "base": "変わる",
-      "baseReading": "かわる"
-    },
-    {
-      "text": "きました",
-      "reading": "きました",
-      "meaning": "has come",
-      "jlpt": "N5",
-      "base": "くる",
-      "baseReading": "くる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "奈良",
-      "reading": "なら",
-      "meaning": "Nara",
-      "jlpt": "N3"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "や",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "平安",
-      "reading": "へいあん",
-      "meaning": "Heian",
-      "jlpt": "N2"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "貴族",
-      "reading": "きぞく",
-      "meaning": "aristocracy",
+      "text": "家族連れ",
+      "reading": "かぞくづれ",
+      "meaning": "families",
       "jlpt": "N1"
     },
     {
@@ -225,309 +502,10 @@
       "meaning": null
     },
     {
-      "text": "政治",
-      "reading": "せいじ",
-      "meaning": "politics",
-      "jlpt": "N3"
-    },
-    {
-      "text": "や",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "文化",
-      "reading": "ぶんか",
-      "meaning": "culture",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "中心",
-      "reading": "ちゅうしん",
-      "meaning": "center",
-      "jlpt": "N3"
-    },
-    {
-      "text": "でした",
-      "reading": "でした",
-      "meaning": "was",
-      "jlpt": "N5",
-      "base": "です",
-      "baseReading": "です"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "その",
-      "reading": "その",
-      "meaning": "that",
-      "jlpt": "N5"
-    },
-    {
-      "text": "後",
-      "reading": "あと",
-      "meaning": "after",
-      "jlpt": "N4"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "武士",
-      "reading": "ぶし",
-      "meaning": "samurai",
+      "text": "訪れる",
+      "reading": "おとずれる",
+      "meaning": "to visit",
       "jlpt": "N2"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "力",
-      "reading": "ちから",
-      "meaning": "power",
-      "jlpt": "N4"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "持ち",
-      "reading": "もち",
-      "meaning": "to hold",
-      "jlpt": "N5",
-      "base": "持つ",
-      "baseReading": "もつ"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "幕府",
-      "reading": "ばくふ",
-      "meaning": "shogunate",
-      "jlpt": "N1"
-    },
-    {
-      "text": "による",
-      "reading": "による",
-      "meaning": "based on",
-      "jlpt": "N2"
-    },
-    {
-      "text": "支配",
-      "reading": "しはい",
-      "meaning": "rule",
-      "jlpt": "N1"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "続きました",
-      "reading": "つづきました",
-      "meaning": "continued",
-      "jlpt": "N4",
-      "base": "続く",
-      "baseReading": "つづく"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "江戸",
-      "reading": "えど",
-      "meaning": "Edo",
-      "jlpt": "N2"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "約",
-      "reading": "やく",
-      "meaning": "approximately",
-      "jlpt": "N3"
-    },
-    {
-      "text": "260",
-      "reading": "にひゃくろくじゅう",
-      "meaning": "260",
-      "jlpt": "N5"
-    },
-    {
-      "text": "年間",
-      "reading": "ねんかん",
-      "meaning": "years period",
-      "jlpt": "N4"
-    },
-    {
-      "text": "も",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "平和",
-      "reading": "へいわ",
-      "meaning": "peace",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "続いた",
-      "reading": "つづいた",
-      "meaning": "continued",
-      "jlpt": "N4",
-      "base": "続く",
-      "baseReading": "つづく"
-    },
-    {
-      "text": "こと",
-      "reading": "こと",
-      "meaning": "fact",
-      "jlpt": "N5"
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "知られて",
-      "reading": "しられて",
-      "meaning": "known",
-      "jlpt": "N3",
-      "base": "知る",
-      "baseReading": "しる"
-    },
-    {
-      "text": "います",
-      "reading": "います",
-      "meaning": "to be",
-      "jlpt": "N5",
-      "base": "いる",
-      "baseReading": "いる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "この",
-      "reading": "この",
-      "meaning": "this",
-      "jlpt": "N5"
-    },
-    {
-      "text": "時期",
-      "reading": "じき",
-      "meaning": "period",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "町人",
-      "reading": "ちょうにん",
-      "meaning": "townspeople",
-      "jlpt": "N1"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "文化",
-      "reading": "ぶんか",
-      "meaning": "culture",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "栄えました",
-      "reading": "さかえました",
-      "meaning": "flourished",
-      "jlpt": "N1",
-      "base": "栄える",
-      "baseReading": "さかえる"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "明治",
-      "reading": "めいじ",
-      "meaning": "Meiji",
-      "jlpt": "N2"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "なる",
-      "reading": "なる",
-      "meaning": "to become",
-      "jlpt": "N5"
     },
     {
       "text": "と",
@@ -535,180 +513,20 @@
       "meaning": null
     },
     {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "日本",
-      "reading": "にほん",
-      "meaning": "Japan",
-      "jlpt": "N5"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "西洋",
-      "reading": "せいよう",
-      "meaning": "the West",
-      "jlpt": "N2"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "技術",
-      "reading": "ぎじゅつ",
-      "meaning": "technology",
-      "jlpt": "N3"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "取り入れ",
-      "reading": "とりいれ",
-      "meaning": "to adopt",
-      "jlpt": "N2",
-      "base": "取り入れる",
-      "baseReading": "とりいれる"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "近代化",
-      "reading": "きんだいか",
-      "meaning": "modernization",
-      "jlpt": "N1"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "進めました",
-      "reading": "すすめました",
-      "meaning": "advanced",
+      "text": "期待されて",
+      "reading": "きたいされて",
+      "meaning": "is expected",
       "jlpt": "N3",
-      "base": "進める",
-      "baseReading": "すすめる"
+      "base": "期待する",
+      "baseReading": "きたいする"
     },
     {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "歴史",
-      "reading": "れきし",
-      "meaning": "history",
-      "jlpt": "N4"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "学ぶ",
-      "reading": "まなぶ",
-      "meaning": "to learn",
-      "jlpt": "N3"
-    },
-    {
-      "text": "こと",
-      "reading": "こと",
-      "meaning": "act of",
-      "jlpt": "N5"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "現在",
-      "reading": "げんざい",
-      "meaning": "the present",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "社会",
-      "reading": "しゃかい",
-      "meaning": "society",
-      "jlpt": "N3"
-    },
-    {
-      "text": "を",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "理解",
-      "reading": "りかい",
-      "meaning": "understanding",
-      "jlpt": "N3"
-    },
-    {
-      "text": "する",
-      "reading": "する",
-      "meaning": "to do",
-      "jlpt": "N5"
-    },
-    {
-      "text": "ため",
-      "reading": "ため",
-      "meaning": "for the sake of",
-      "jlpt": "N4"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "とても",
-      "reading": "とても",
-      "meaning": "very",
-      "jlpt": "N5"
-    },
-    {
-      "text": "大切",
-      "reading": "たいせつ",
-      "meaning": "important",
-      "jlpt": "N5"
-    },
-    {
-      "text": "です",
-      "reading": "です",
-      "meaning": "is",
-      "jlpt": "N5"
+      "text": "います",
+      "reading": "います",
+      "meaning": "to be",
+      "jlpt": "N5",
+      "base": "いる",
+      "baseReading": "いる"
     },
     {
       "text": "。",
