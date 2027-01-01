@@ -1,70 +1,12 @@
 {
-  "title": "最新テクノロジーが変える未来の暮らし",
-  "subtitle": "科学技術 · 読み時間 約3分",
+  "title": "和食の魅力、世界へ広がる",
+  "subtitle": "文化 · 読み時間 約4分",
   "segments": [
     {
-      "text": "今年",
-      "reading": "ことし",
-      "meaning": "this year",
+      "text": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
       "jlpt": "N5"
-    },
-    {
-      "text": "も",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "さまざまな",
-      "reading": "さまざまな",
-      "meaning": "various",
-      "jlpt": "N2"
-    },
-    {
-      "text": "最新",
-      "reading": "さいしん",
-      "meaning": "latest",
-      "jlpt": "N2"
-    },
-    {
-      "text": "テクノロジー",
-      "reading": "テクノロジー",
-      "meaning": "technology",
-      "jlpt": "N2"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "発表",
-      "reading": "はっぴょう",
-      "meaning": "announcement",
-      "jlpt": "N3"
-    },
-    {
-      "text": "され",
-      "reading": "され",
-      "meaning": "to be done",
-      "jlpt": "N4",
-      "base": "する",
-      "baseReading": "する"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "私",
-      "reading": "わたし",
-      "meaning": "I",
-      "jlpt": "N5"
-    },
-    {
-      "text": "たち",
-      "reading": null,
-      "meaning": null
     },
     {
       "text": "の",
@@ -72,34 +14,185 @@
       "meaning": null
     },
     {
-      "text": "暮らし",
-      "reading": "くらし",
-      "meaning": "life, living",
-      "jlpt": "N3"
+      "text": "食文化",
+      "reading": "しょくぶんか",
+      "meaning": "food culture",
+      "jlpt": "N2"
     },
     {
-      "text": "を",
+      "text": "は",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "大きく",
-      "reading": "おおきく",
-      "meaning": "greatly",
-      "jlpt": "N5",
-      "base": "大きい",
-      "baseReading": "おおきい"
+      "text": "四季",
+      "reading": "しき",
+      "meaning": "four seasons",
+      "jlpt": "N2"
     },
     {
-      "text": "変え",
-      "reading": "かえ",
-      "meaning": "to change",
-      "jlpt": "N4",
-      "base": "変える",
-      "baseReading": "かえる"
+      "text": "の",
+      "reading": null,
+      "meaning": null
     },
     {
-      "text": "よう",
+      "text": "変化",
+      "reading": "へんか",
+      "meaning": "change",
+      "jlpt": "N3"
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "深く",
+      "reading": "ふかく",
+      "meaning": "deeply",
+      "jlpt": "N3",
+      "base": "深い",
+      "baseReading": "ふかい"
+    },
+    {
+      "text": "結びついて",
+      "reading": "むすびついて",
+      "meaning": "connected",
+      "jlpt": "N2",
+      "base": "結びつく",
+      "baseReading": "むすびつく"
+    },
+    {
+      "text": "います",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "2013",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "年",
+      "reading": "ねん",
+      "meaning": "year",
+      "jlpt": "N5"
+    },
+    {
+      "text": "には",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "「",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "和食",
+      "reading": "わしょく",
+      "meaning": "Japanese cuisine",
+      "jlpt": "N3"
+    },
+    {
+      "text": "」",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "ユネスコ",
+      "reading": "ユネスコ",
+      "meaning": "UNESCO",
+      "jlpt": "N1"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "無形",
+      "reading": "むけい",
+      "meaning": "intangible",
+      "jlpt": "N1"
+    },
+    {
+      "text": "文化遺産",
+      "reading": "ぶんかいさん",
+      "meaning": "cultural heritage",
+      "jlpt": "N1"
+    },
+    {
+      "text": "に",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "登録",
+      "reading": "とうろく",
+      "meaning": "registration",
+      "jlpt": "N2"
+    },
+    {
+      "text": "されました",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "\n\n",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "和食",
+      "reading": "わしょく",
+      "meaning": "Japanese cuisine",
+      "jlpt": "N3"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "基本",
+      "reading": "きほん",
+      "meaning": "basics",
+      "jlpt": "N3"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "「",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "一汁三菜",
+      "reading": "いちじゅうさんさい",
+      "meaning": "one soup, three dishes",
+      "jlpt": "N1"
+    },
+    {
+      "text": "」",
       "reading": null,
       "meaning": null
     },
@@ -109,20 +202,118 @@
       "meaning": null
     },
     {
-      "text": "し",
-      "reading": "し",
-      "meaning": "to do",
-      "jlpt": "N5",
-      "base": "する",
-      "baseReading": "する"
+      "text": "呼ばれ",
+      "reading": "よばれ",
+      "meaning": "is called",
+      "jlpt": "N4",
+      "base": "呼ぶ",
+      "baseReading": "よぶ"
     },
     {
-      "text": "て",
+      "text": "、",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "いる",
+      "text": "ご飯",
+      "reading": "ごはん",
+      "meaning": "rice",
+      "jlpt": "N5"
+    },
+    {
+      "text": "と",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "味噌汁",
+      "reading": "みそしる",
+      "meaning": "miso soup",
+      "jlpt": "N3"
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "おかず",
+      "reading": "おかず",
+      "meaning": "side dish",
+      "jlpt": "N4"
+    },
+    {
+      "text": "から",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "成り立って",
+      "reading": "なりたって",
+      "meaning": "is composed",
+      "jlpt": "N2",
+      "base": "成り立つ",
+      "baseReading": "なりたつ"
+    },
+    {
+      "text": "います",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "栄養",
+      "reading": "えいよう",
+      "meaning": "nutrition",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "バランス",
+      "reading": "バランス",
+      "meaning": "balance",
+      "jlpt": "N2"
+    },
+    {
+      "text": "が",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "良い",
+      "reading": "よい",
+      "meaning": "good",
+      "jlpt": "N5"
+    },
+    {
+      "text": "こと",
+      "reading": "こと",
+      "meaning": "thing",
+      "jlpt": "N5"
+    },
+    {
+      "text": "でも",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "知られて",
+      "reading": "しられて",
+      "meaning": "known",
+      "jlpt": "N3",
+      "base": "知る",
+      "baseReading": "しる"
+    },
+    {
+      "text": "います",
       "reading": null,
       "meaning": null
     },
@@ -143,36 +334,18 @@
       "jlpt": "N3"
     },
     {
-      "text": "注目",
-      "reading": "ちゅうもく",
-      "meaning": "attention",
+      "text": "「",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "だし",
+      "reading": "だし",
+      "meaning": "soup stock",
       "jlpt": "N2"
     },
     {
-      "text": "さ",
-      "reading": "さ",
-      "meaning": "to do",
-      "jlpt": "N5",
-      "base": "する",
-      "baseReading": "する"
-    },
-    {
-      "text": "れ",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "て",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "いる",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "の",
+      "text": "」",
       "reading": null,
       "meaning": null
     },
@@ -182,151 +355,9 @@
       "meaning": null
     },
     {
-      "text": "人工知能",
-      "reading": "じんこうちのう",
-      "meaning": "artificial intelligence",
-      "jlpt": "N1"
-    },
-    {
-      "text": "だ",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "会話",
-      "reading": "かいわ",
-      "meaning": "conversation",
-      "jlpt": "N4"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "できる",
-      "reading": "できる",
-      "meaning": "to be able to",
-      "jlpt": "N4"
-    },
-    {
-      "text": "ロボット",
-      "reading": "ロボット",
-      "meaning": "robot",
-      "jlpt": "N3"
-    },
-    {
-      "text": "は",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "家庭",
-      "reading": "かてい",
-      "meaning": "household",
-      "jlpt": "N3"
-    },
-    {
-      "text": "や",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "病院",
-      "reading": "びょういん",
-      "meaning": "hospital",
-      "jlpt": "N5"
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "活躍",
-      "reading": "かつやく",
-      "meaning": "active role",
-      "jlpt": "N2"
-    },
-    {
-      "text": "し",
-      "reading": "し",
-      "meaning": "to do",
-      "jlpt": "N5",
-      "base": "する",
-      "baseReading": "する"
-    },
-    {
-      "text": "始め",
-      "reading": "はじめ",
-      "meaning": "to begin",
-      "jlpt": "N4",
-      "base": "始める",
-      "baseReading": "はじめる"
-    },
-    {
-      "text": "て",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "いる",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "また",
-      "reading": "また",
-      "meaning": "also",
-      "jlpt": "N5"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "環境",
-      "reading": "かんきょう",
-      "meaning": "environment",
-      "jlpt": "N3"
-    },
-    {
-      "text": "に",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "優しい",
-      "reading": "やさしい",
-      "meaning": "gentle, kind",
-      "jlpt": "N4"
-    },
-    {
-      "text": "エネルギー",
-      "reading": "エネルギー",
-      "meaning": "energy",
-      "jlpt": "N2"
-    },
-    {
-      "text": "技術",
-      "reading": "ぎじゅつ",
-      "meaning": "technology",
+      "text": "和食",
+      "reading": "わしょく",
+      "meaning": "Japanese cuisine",
       "jlpt": "N3"
     },
     {
@@ -335,54 +366,9 @@
       "meaning": null
     },
     {
-      "text": "開発",
-      "reading": "かいはつ",
-      "meaning": "development",
-      "jlpt": "N2"
-    },
-    {
-      "text": "も",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "進ん",
-      "reading": "すすん",
-      "meaning": "to advance",
-      "jlpt": "N4",
-      "base": "進む",
-      "baseReading": "すすむ"
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "いる",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "太陽",
-      "reading": "たいよう",
-      "meaning": "sun",
-      "jlpt": "N3"
-    },
-    {
-      "text": "の",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "光",
-      "reading": "ひかり",
-      "meaning": "light",
+      "text": "味",
+      "reading": "あじ",
+      "meaning": "flavor",
       "jlpt": "N4"
     },
     {
@@ -391,23 +377,116 @@
       "meaning": null
     },
     {
-      "text": "効率",
-      "reading": "こうりつ",
-      "meaning": "efficiency",
+      "text": "支える",
+      "reading": "ささえる",
+      "meaning": "to support",
+      "jlpt": "N2"
+    },
+    {
+      "text": "大切",
+      "reading": "たいせつ",
+      "meaning": "important",
+      "jlpt": "N5"
+    },
+    {
+      "text": "な",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "存在",
+      "reading": "そんざい",
+      "meaning": "existence",
+      "jlpt": "N2"
+    },
+    {
+      "text": "です",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "昆布",
+      "reading": "こんぶ",
+      "meaning": "kelp",
+      "jlpt": "N2"
+    },
+    {
+      "text": "や",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "かつお節",
+      "reading": "かつおぶし",
+      "meaning": "bonito flakes",
       "jlpt": "N1"
     },
     {
-      "text": "よく",
-      "reading": "よく",
-      "meaning": "well",
-      "jlpt": "N5",
-      "base": "よい",
-      "baseReading": "よい"
+      "text": "から",
+      "reading": null,
+      "meaning": null
     },
     {
-      "text": "電気",
-      "reading": "でんき",
-      "meaning": "electricity",
+      "text": "とれる",
+      "reading": "とれる",
+      "meaning": "to be extracted",
+      "jlpt": "N3",
+      "base": "取れる",
+      "baseReading": "とれる"
+    },
+    {
+      "text": "うま味",
+      "reading": "うまみ",
+      "meaning": "umami",
+      "jlpt": "N1"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "今",
+      "reading": "いま",
+      "meaning": "now",
+      "jlpt": "N5"
+    },
+    {
+      "text": "や",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "世界",
+      "reading": "せかい",
+      "meaning": "world",
+      "jlpt": "N5"
+    },
+    {
+      "text": "共通",
+      "reading": "きょうつう",
+      "meaning": "common",
+      "jlpt": "N2"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "言葉",
+      "reading": "ことば",
+      "meaning": "word",
       "jlpt": "N5"
     },
     {
@@ -416,38 +495,7 @@
       "meaning": null
     },
     {
-      "text": "変える",
-      "reading": "かえる",
-      "meaning": "to change",
-      "jlpt": "N4"
-    },
-    {
-      "text": "装置",
-      "reading": "そうち",
-      "meaning": "device, equipment",
-      "jlpt": "N2"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "登場",
-      "reading": "とうじょう",
-      "meaning": "appearance",
-      "jlpt": "N2"
-    },
-    {
-      "text": "し",
-      "reading": "し",
-      "meaning": "to do",
-      "jlpt": "N5",
-      "base": "する",
-      "baseReading": "する"
-    },
-    {
-      "text": "た",
+      "text": "なりました",
       "reading": null,
       "meaning": null
     },
@@ -462,16 +510,76 @@
       "meaning": null
     },
     {
-      "text": "専門",
-      "reading": "せんもん",
-      "meaning": "specialty",
+      "text": "近年",
+      "reading": "きんねん",
+      "meaning": "recent years",
+      "jlpt": "N2"
+    },
+    {
+      "text": "、",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "寿司",
+      "reading": "すし",
+      "meaning": "sushi",
+      "jlpt": "N4"
+    },
+    {
+      "text": "や",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "ラーメン",
+      "reading": "ラーメン",
+      "meaning": "ramen",
+      "jlpt": "N5"
+    },
+    {
+      "text": "は",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "海外",
+      "reading": "かいがい",
+      "meaning": "overseas",
       "jlpt": "N3"
     },
     {
-      "text": "家",
-      "reading": "か",
-      "meaning": "expert (suffix)",
+      "text": "で",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "大変",
+      "reading": "たいへん",
+      "meaning": "very",
+      "jlpt": "N4"
+    },
+    {
+      "text": "人気",
+      "reading": "にんき",
+      "meaning": "popular",
       "jlpt": "N3"
+    },
+    {
+      "text": "です",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "。",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "専門家",
+      "reading": "せんもんか",
+      "meaning": "expert",
+      "jlpt": "N2"
     },
     {
       "text": "は",
@@ -484,53 +592,73 @@
       "meaning": null
     },
     {
-      "text": "便利",
-      "reading": "べんり",
-      "meaning": "convenient",
+      "text": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
       "jlpt": "N5"
     },
     {
-      "text": "さ",
+      "text": "の",
       "reading": null,
       "meaning": null
     },
     {
-      "text": "だけ",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "で",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "なく",
-      "reading": "なく",
-      "meaning": "not",
-      "jlpt": "N4",
-      "base": "ない",
-      "baseReading": "ない"
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "安全",
-      "reading": "あんぜん",
-      "meaning": "safety",
-      "jlpt": "N3"
-    },
-    {
-      "text": "性",
-      "reading": "せい",
-      "meaning": "-ness (suffix)",
+      "text": "食文化",
+      "reading": "しょくぶんか",
+      "meaning": "food culture",
       "jlpt": "N2"
     },
     {
-      "text": "も",
+      "text": "を",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "次",
+      "reading": "つぎ",
+      "meaning": "next",
+      "jlpt": "N5"
+    },
+    {
+      "text": "の",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "世代",
+      "reading": "せだい",
+      "meaning": "generation",
+      "jlpt": "N2"
+    },
+    {
+      "text": "へ",
+      "reading": null,
+      "meaning": null
+    },
+    {
+      "text": "伝えて",
+      "reading": "つたえて",
+      "meaning": "to pass on",
+      "jlpt": "N4",
+      "base": "伝える",
+      "baseReading": "つたえる"
+    },
+    {
+      "text": "いく",
+      "reading": "いく",
+      "meaning": "to go/continue",
+      "jlpt": "N5",
+      "base": "行く",
+      "baseReading": "いく"
+    },
+    {
+      "text": "こと",
+      "reading": "こと",
+      "meaning": "thing",
+      "jlpt": "N5"
+    },
+    {
+      "text": "が",
       "reading": null,
       "meaning": null
     },
@@ -556,120 +684,15 @@
       "meaning": null
     },
     {
-      "text": "指摘",
-      "reading": "してき",
-      "meaning": "pointing out",
-      "jlpt": "N1"
-    },
-    {
-      "text": "する",
-      "reading": "する",
-      "meaning": "to do",
-      "jlpt": "N5"
-    },
-    {
-      "text": "。",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "\n\n",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "新しい",
-      "reading": "あたらしい",
-      "meaning": "new",
-      "jlpt": "N5"
-    },
-    {
-      "text": "技術",
-      "reading": "ぎじゅつ",
-      "meaning": "technology",
-      "jlpt": "N3"
-    },
-    {
-      "text": "と",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "どう",
-      "reading": "どう",
-      "meaning": "how",
-      "jlpt": "N5"
-    },
-    {
-      "text": "付き合う",
-      "reading": "つきあう",
-      "meaning": "to associate with",
-      "jlpt": "N2"
-    },
-    {
-      "text": "か",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "、",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "私",
-      "reading": "わたし",
-      "meaning": "I",
-      "jlpt": "N5"
-    },
-    {
-      "text": "たち",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "一人一人",
-      "reading": "ひとりひとり",
-      "meaning": "each person",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "考える",
-      "reading": "かんがえる",
-      "meaning": "to think",
-      "jlpt": "N4"
-    },
-    {
-      "text": "時代",
-      "reading": "じだい",
-      "meaning": "era",
-      "jlpt": "N3"
-    },
-    {
-      "text": "が",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "来",
-      "reading": "き",
-      "meaning": "to come",
+      "text": "話して",
+      "reading": "はなして",
+      "meaning": "says",
       "jlpt": "N5",
-      "base": "来る",
-      "baseReading": "くる"
+      "base": "話す",
+      "baseReading": "はなす"
     },
     {
-      "text": "て",
-      "reading": null,
-      "meaning": null
-    },
-    {
-      "text": "いる",
+      "text": "います",
       "reading": null,
       "meaning": null
     },
